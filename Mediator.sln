@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mediator", "Mediator\Mediator.csproj", "{13511D2D-F30C-405D-8E27-81C553F4F497}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13511D2D-F30C-405D-8E27-81C553F4F497}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13511D2D-F30C-405D-8E27-81C553F4F497}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13511D2D-F30C-405D-8E27-81C553F4F497}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13511D2D-F30C-405D-8E27-81C553F4F497}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
